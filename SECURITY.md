@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in any Audren repository (`audren-xyz/audren`, `audren-xyz/examples`, BN254 Groth16 circuit, SDKs, Privacy Relayer, or web application), please report it privately to:
+If you discover a security vulnerability in any Audren repository (`audren-xyz/audren`, `audren-xyz/gateway`, `audren-xyz/examples`, BN254 Groth16 circuit, SDKs, Gateway/Privacy Relayer, or web application), please report it privately to:
 
 - **Email:** `security@audren.xyz`
 - **RFC 9116 `security.txt`:** [`https://audren.xyz/.well-known/security.txt`](https://audren.xyz/.well-known/security.txt)
@@ -17,7 +17,8 @@ Do not open public GitHub issues or disclose active vulnerabilities publicly bef
 
 ## In-Scope Components
 
-- `audren-xyz/audren` — on-chain sBPFv3 Solana program (`program/`), `crates/audren-core/` (`12` PDAs, `9` instruction tags, `33` errors), `crates/audren-circuits/` (`17,861` R1CS BN254 Groth16 & WASM prover), `crates/client/`, `crates/audren-ffi/` (`52` synced zero-panic UniFFI exports: `42` fallible `Result` + `10` infallible), `@audren/sdk` (`packages/sdk/`), `AudrenSDK` (`packages/swift/`), `xyz.audren.sdk` (`packages/kotlin/`), Privacy Relayer (`apps/relay/`), and web application (`apps/web/`)
+- `audren-xyz/audren` — on-chain sBPFv3 Solana program (`program/`), `crates/audren-core/` (`12` PDAs, `9` instruction tags, `33` errors), `crates/audren-circuits/` (`17,861` R1CS BN254 Groth16 & WASM prover), `crates/client/`, `crates/audren-ffi/` (`52` synced zero-panic UniFFI exports: `42` fallible `Result` + `10` infallible), `@audren-xyz/sdk` (`packages/sdk/`), `AudrenSDK` (`packages/swift/`), `xyz.audren.sdk` (`packages/kotlin/`), legacy Privacy Relayer (`apps/relay/`), and web application (`apps/web/`)
+- `audren-xyz/gateway` — standalone Audren Gateway v1 (`audren-gateway/v1`) Cloudflare Workers reference (`cloudflare/`), 24-check conformance CLI (`@audren-xyz/gateway-conformance`), and Ed25519 signed screening publisher (`@audren-xyz/gateway-screening-publisher`)
 - `audren-xyz/examples` — official 4-language runnable integrations consuming the Audren SDKs
 
 ## Deployment Status & Boundaries
