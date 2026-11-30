@@ -48,6 +48,7 @@ Integrators can interact directly with the permissionless on-chain program (via 
 ### On-Chain Verification & Links
 
 - **Live App & Docs:** [audren.xyz](https://audren.xyz) · [Wallet & Sandbox](https://audren.xyz/demo/) · [Gateways Policy Builder](https://audren.xyz/gateways/) · [Architecture](https://audren.xyz/architecture/) · [Developers](https://audren.xyz/developers/) · [Privacy](https://audren.xyz/privacy/)
+- **AI Agent Reference:** [`audren.xyz/llms.txt`](https://audren.xyz/llms.txt) · [`audren.xyz/llms-full.txt`](https://audren.xyz/llms-full.txt) (complete engineering spec, verified PDAs, SDK snippets, and Gateway v1 runbook)
 - **Solana Program ID (Mainnet & Devnet):** [`AUDRBK6kVkQoEGm3EB7swd34SUPqrHZeNEkB5vZWVSv3`](https://explorer.solana.com/address/AUDRBK6kVkQoEGm3EB7swd34SUPqrHZeNEkB5vZWVSv3)
 - **Canonical Pool `#0` PDA (`audren_pool`):** [`5Bvt5f5QMfsVb9TyX8bzkRMvAX6JSWwRtnymGveF9U3G`](https://explorer.solana.com/address/5Bvt5f5QMfsVb9TyX8bzkRMvAX6JSWwRtnymGveF9U3G)
 - **GlobalRootHistory PDA (`audren_roots`):** [`249YJTuRtiKAnh346Tc18kF9bHrktdrTzyJMtvUKUgC7`](https://explorer.solana.com/address/249YJTuRtiKAnh346Tc18kF9bHrktdrTzyJMtvUKUgC7)
