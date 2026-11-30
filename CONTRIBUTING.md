@@ -14,8 +14,8 @@ See [`audren-xyz/audren/CONTRIBUTING.md`](https://github.com/audren-xyz/audren/b
 
 See [`audren-xyz/gateway/AGENTS.md`](https://github.com/audren-xyz/gateway/blob/main/AGENTS.md). Before opening a PR:
 
-1. Keep `cloudflare/` 100% standalone (`< 150 KiB` gzipped Worker bundle, zero `file:`/`workspace:` imports, neutral defaults in `wrangler.jsonc`, strict Solana fee terminology).
-2. Pass all 24 `@audren-xyz/gateway-conformance` checks, all Cloudflare firewall/guard/hook/pricing tests, and the screening publisher tests.
+1. Keep `cloudflare/` 100% standalone (`< 150 KiB` gzipped Worker bundle, zero `file:`/`workspace:` imports, neutral defaults in `wrangler.jsonc`, strict Solana transaction & priority fee terminology).
+2. Pass all 26 Cloudflare firewall/guard/hook/pricing tests, all 24 `@audren-xyz/gateway-conformance` checks, and the 4 screening publisher tests.
 
 ## Standardized 4-Language Examples (`audren-xyz/examples`)
 
@@ -24,8 +24,9 @@ See [`audren-xyz/examples/AGENTS.md`](https://github.com/audren-xyz/examples/blo
 1. Never duplicate PDA seeds, account offsets, instruction layouts, or `JUPITER_CPI_EXCLUDED_DEXES` — always import the official SDKs.
 2. Keep all 4 `quickstart` examples (`rust`, `typescript`, `swift`, `kotlin`) 100% byte-for-byte identical in canonical stdout (`diff -u` enforced in CI on Linux & macOS).
 
-## Security & Licensing
+## Security, Code of Conduct & Licensing
 
 - **Security issues:** Report privately to `security@audren.xyz` — see [`SECURITY.md`](./SECURITY.md).
-- **Secrets:** Never commit keypairs, `.credentials/`, `wrangler.prod.jsonc`, `.dev.vars`, private RPC URLs, or operator configs.
+- **Code of Conduct:** See [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md).
+- **Secrets:** Never commit keypairs (`hot-payer.json`, `gateway-payer.json`), `.credentials/`, `wrangler.prod.jsonc`, `wrangler.{mainnet,devnet}.jsonc`, `.dev.vars`, private RPC URLs, or operator configs.
 - **License:** All contributions are licensed under Apache-2.0.
