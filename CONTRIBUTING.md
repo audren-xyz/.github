@@ -6,7 +6,7 @@ Thank you for contributing to Audren! Every repository under [`audren-xyz`](http
 
 See [`audren-xyz/audren/CONTRIBUTING.md`](https://github.com/audren-xyz/audren/blob/main/CONTRIBUTING.md) and [`AGENTS.md`](https://github.com/audren-xyz/audren/blob/main/AGENTS.md). Before opening a PR (in cold-start order):
 
-1. Run `python3 idl/verify-idl.py` (verifies Codama/Anchor IDLs, all 4 SDKs, all 72 synced UniFFI exports + `<REDACTED>` redaction, WASM/PK/worker cache-buster pins, `spec/test-vectors.json`, docs, and toolchain pins).
+1. Run `python3 idl/verify-idl.py` (verifies Codama/Anchor IDLs, all 4 SDKs, all 74 synced UniFFI exports + `<REDACTED>` redaction, WASM/PK/worker cache-buster pins, `spec/test-vectors.json`, docs, and toolchain pins).
 2. Check isolated sBPFv3 manifests (`program/`, `tests/mock-router/`, `tests/mock-hook/` via `--manifest-path`), build `@audren-xyz/sdk` (`pnpm --dir packages/sdk install --frozen-lockfile && pnpm --dir packages/sdk build` — needed for `cross_sdk_litesvm` and cluster scripts; `apps/web` and `apps/relay` consume published `@audren-xyz/sdk` from npm), build deterministic sBPFv3 ELFs into `target/deploy/` (`scripts/build-sbf.py`), and build the native FFI shared library (`cargo build -p audren-ffi --release`, required for Swift/Kotlin).
 3. Run the full Rust (`cargo test --release --workspace`), TypeScript (`packages/sdk`, `apps/relay`, `apps/web`), Swift (`(cd packages/swift && swift test)` on macOS), and Kotlin (`(cd packages/kotlin && gradle test)` on JDK 21 + Gradle 9.7.1) suites against the real sBPFv3 `audren.so`, `audren_mock_router.so`, and `audren_mock_hook.so`.
 
