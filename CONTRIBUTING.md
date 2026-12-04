@@ -29,5 +29,5 @@ See [`audren-xyz/examples/AGENTS.md`](https://github.com/audren-xyz/examples/blo
 
 - **Security issues:** Report privately to `security@audren.xyz` — see [`SECURITY.md`](./SECURITY.md).
 - **Code of Conduct:** See [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md).
-- **Secrets:** Never commit keypairs (`hot-payer.json`, `gateway-payer.json`), `.credentials/`, `wrangler.prod.jsonc`, `wrangler.{mainnet,devnet}.jsonc`, `.dev.vars`, private RPC URLs, or operator configs.
+- **Secrets:** Never commit keypairs (`hot-payer.json`, `gateway-payer.json`), local credential directories, `.npmrc` token files, `wrangler.prod.jsonc`, `wrangler.{mainnet,devnet}.jsonc`, `.dev.vars`, private RPC URLs, or operator configs.
 - **License:** All contributions are licensed under Apache-2.0.
