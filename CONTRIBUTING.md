@@ -6,7 +6,7 @@ Thank you for contributing to Audren! The code repositories under [`audren-xyz`]
 
 | Repository | Guide & Required Checks |
 | --- | --- |
-| [**`audren-xyz/audren`**](https://github.com/audren-xyz/audren) | Read [`CONTRIBUTING.md`](https://github.com/audren-xyz/audren/blob/main/CONTRIBUTING.md) and [`AGENTS.md`](https://github.com/audren-xyz/audren/blob/main/AGENTS.md). Run `python3 idl/verify-idl.py` (IDLs, 4 SDKs, `135` UniFFI exports + `22` `<REDACTED>` overrides, WASM/PK/UPK pins, docs), Rust clippy/tests across all manifests, `packages/sdk` + `apps/web` checks & Wrangler dry-runs, Swift/Kotlin conformance (`swift test` / `gradle test`), and sBPFv3 `litesvm_e2e` + `cross_sdk_litesvm` when touching on-chain code. |
+| [**`audren-xyz/audren`**](https://github.com/audren-xyz/audren) | Read [`CONTRIBUTING.md`](https://github.com/audren-xyz/audren/blob/main/CONTRIBUTING.md) and [`AGENTS.md`](https://github.com/audren-xyz/audren/blob/main/AGENTS.md). Run `python3 idl/verify-idl.py` (IDLs, 4 SDKs, `135` UniFFI exports + `23` `<REDACTED>` overrides, WASM/PK/UPK pins, docs), Rust clippy/tests across all manifests, `packages/sdk` + `apps/web` checks & Wrangler dry-runs, Swift/Kotlin conformance (`swift test` / `gradle test`), and sBPFv3 `litesvm_e2e` + `cross_sdk_litesvm` when touching on-chain code. |
 | [**`audren-xyz/gateway`**](https://github.com/audren-xyz/gateway) | Read [`CONTRIBUTING.md`](https://github.com/audren-xyz/gateway/blob/main/CONTRIBUTING.md) and [`AGENTS.md`](https://github.com/audren-xyz/gateway/blob/main/AGENTS.md). Keep `cloudflare/` 100% standalone (`< 150 KiB` gzipped, zero `file:`/`workspace:` imports, Mainnet starter defaults in `wrangler.jsonc`, strict Solana fee terminology) and pass tests across `cloudflare/`, `packages/gateway-core/`, `spec/conformance/` (24 checks), and `tools/screening-publisher/`. |
 | [**`audren-xyz/examples`**](https://github.com/audren-xyz/examples) | Read [`AGENTS.md`](https://github.com/audren-xyz/examples/blob/main/AGENTS.md). Always import official SDKs (zero hand-rolled wire constants) and keep all 4 language quickstarts (`rust`, `typescript`, `swift`, `kotlin`) 100% byte-for-byte identical in canonical stdout (`diff -u` enforced in CI). |
 
@@ -20,5 +20,5 @@ Thank you for contributing to Audren! The code repositories under [`audren-xyz`]
 
 - **Security issues:** Report privately to `security@audren.xyz` — see [`SECURITY.md`](./SECURITY.md). Do not open public issues for unpatched vulnerabilities.
 - **Code of Conduct:** See [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md).
-- **Secrets:** Never commit keypairs (`hot-payer.json`, `gateway-payer.json`), local credential directories, `.npmrc` token files, `wrangler.prod.jsonc`, `wrangler.{mainnet,devnet}.jsonc`, `.dev.vars`, private RPC URLs, or Cloudflare `account_id`s.
+- **Secrets:** Never commit operator or fee-payer keypair JSON files, local credential directories, `.npmrc` token files, `wrangler.prod.jsonc`, `wrangler.{mainnet,devnet}.jsonc`, `.dev.vars`, private RPC URLs, or Cloudflare `account_id`s.
 - **License:** All contributions are licensed under Apache-2.0.
