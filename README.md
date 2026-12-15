@@ -1,16 +1,8 @@
-# `audren-xyz/.github`
+# Audren Organization Community Health Files
 
-Organization profile and community health defaults for **[Audren](https://audren.xyz)** (`https://github.com/audren-xyz`).
+Shared community health, security, and contribution standards for all `audren-xyz` repositories (`audren`, `gateway`, `examples`).
 
-## Contents
-
-- [`profile/README.md`](./profile/README.md) — Public GitHub organization overview displayed on [`github.com/audren-xyz`](https://github.com/audren-xyz)
-- [`SECURITY.md`](./SECURITY.md) — Default vulnerability disclosure policy (`security@audren.xyz`) across all `audren-xyz` repositories
-- [`CONTRIBUTING.md`](./CONTRIBUTING.md) — Organization-wide contributor guide and verification checklist
-- [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) — Contributor Covenant 2.1 Code of Conduct
-
-## Audren Repositories
-
-- **[`audren-xyz/audren`](https://github.com/audren-xyz/audren)** — Core Solana program, `#![no_std]` `audren-cpi` program CPI crate, BLS12-381 Groth16 circuit & WASM prover, X-Wing hybrid PQ memos, IDLs, 4 official SDKs (Rust, `@audren-xyz/sdk`, Swift, Kotlin), and `audren.xyz` web app
-- **[`audren-xyz/gateway`](https://github.com/audren-xyz/gateway)** — Standalone open-source Audren Gateway v1 (`audren-gateway/v1`) specification, published `@audren-xyz/gateway-core`, Cloudflare Workers reference, 24-check conformance CLI, and signed OFAC screening publisher
-- **[`audren-xyz/examples`](https://github.com/audren-xyz/examples)** — Standardized 4-language runnable examples with byte-for-byte canonical parity in CI
+- [Organization Profile](profile/README.md)
+- [Security Policy](SECURITY.md)
+- [Contributing Guide](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
