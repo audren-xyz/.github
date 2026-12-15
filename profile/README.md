@@ -5,6 +5,7 @@
 - **Website & Live Browser Sandbox:** https://audren.xyz
 - **Zero Trusted Setup:** `0 B` proving key, `421 KB` WebAssembly prover (`SmallWood+GKR` over KoalaBear `Poseidon2-KB`), zero elliptic-curve spend proofs
 - **Everyday Micropayments:** 1-TX `~$0.001` Spending Cards (`RFC 8554 LMS_H10`, `1,024` spends/card, lost-phone preimage recovery)
+- **Proof Permissions (`audren-permission/v1`):** Scoped, expiring, one-time, recurring, historical, and revocable zero-knowledge proofs of funds—separating snapshot time, proof validity, and permission duration with zero Solana transactions per check
 - **Direct Solana RPC Recovery:** Compact `10 KB` on-chain ledger pages + 24-bit view-tag Contact Channels—no proprietary indexer required
 
 ## Repositories
