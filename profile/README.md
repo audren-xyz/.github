@@ -14,7 +14,7 @@
 | Repository | Description |
 |---|---|
 | [`audren-xyz/audren`](https://github.com/audren-xyz/audren) | Core Solana sBPFv3 program, `#![no_std]` `audren-cpi`, `SmallWood+GKR` native & WASM prover, IDLs, Rust/TypeScript/Swift/Kotlin SDKs, and Web App |
-| [`audren-xyz/gateway`](https://github.com/audren-xyz/gateway) | Standalone zero-database `audren-gateway/v1` for Cloudflare Workers (`~26 KiB` gzipped) and Node 22+, plus black-box conformance suite |
+| [`audren-xyz/gateway`](https://github.com/audren-xyz/gateway) | Standalone zero-database `audren-gateway/v1` for Cloudflare Workers (`72.00 KiB` raw / `~27 KiB` gzipped) and Node 22+, plus black-box conformance suite |
 | [`audren-xyz/examples`](https://github.com/audren-xyz/examples) | End-to-end runnable quickstarts and production patterns in Rust, TypeScript, Swift, and Kotlin |
 
 ## License & Security
