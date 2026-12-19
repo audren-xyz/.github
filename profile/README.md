@@ -1,22 +1,21 @@
 # Audren
 
-**Open-source post-quantum private payments, 1-TX Everyday Spending Cards, zero-dust private Solana DeFi, and Zero-TX Proof Permissions.**
+**Open-source private payments on Solana — Shielded Vault, Everyday Spending Cards, isolated DeFi swaps, and scoped Proof Permissions.**
 
-- **Website, Wallet & Live Sandbox:** https://audren.xyz
-- **Verifiable On-Chain Program:** `AUDDNwUhY7YPFQ7iwFev8mM1mByrTyW84oeNqeSxH3De` — deterministic Docker sBPFv3 ELF (`solana-verify` + [OtterSec `verify.osec.io`](https://verify.osec.io/status/AUDDNwUhY7YPFQ7iwFev8mM1mByrTyW84oeNqeSxH3De), embedded `.security.txt` V1) + on-chain Solana Program Metadata (`idl` & `security` PDAs on Mainnet & Devnet)
-- **Zero Trusted Setup & `0 B` Proving Key:** 100% Perfect-ZK `SmallWood+GKR` over official Plonky3 `Poseidon2-KoalaBear-t32` (`632 KB` WebAssembly prover), zero elliptic-curve spend proofs, `889,192,448`-note/epoch `O(1)` MASP forest, and `$0` per-spend nullifier rent (`256`-shard Depth-30 SHA-256 IMT)
-- **Everyday Micropayments (`1 TX` Today):** `1,024`-tap tweaked-SHA-256 WOTS+ Spending Cards (`48.4k CU`, `0.157 ms` WASM, Native SOL / SPL / Token-2022, `576 B` cold-seed reclaim + permanent `16 B` `AUDRCDCL` tombstone; `1 TX` even under `ML-DSA-44`)
-- **Zero-TX Proof Permissions (`audren-permission/v2`):** Scoped, expiring, one-time, recurring, historical, and revocable zero-knowledge proofs of funds — separating snapshot time, proof validity, and permission duration with zero Solana transactions per check
-- **Neutral Protocol, Zero Lock-In:** Integrate directly from published Codama `v1.8.0` & Anchor IDLs with zero SDK or Gateway — or opt into our four Apache-2.0 SDKs (`@audren-xyz/sdk@1.14.3`, Rust, Swift, Kotlin), `#![no_std]` `audren-cpi`, and zero-lockup Gateways
-- **Pure-`gMA` Zero-Indexer Recovery:** Sequential `LeafPage`, `NullifierPage`, `CompactMemoPage` (`24-bit` view tags, `44 B` SelfBackup & forward-secure Contact Channels), and `CiphertextPage` (`1,155 B` hybrid PQ X-Wing) — restore everything from a 32-byte seed over any Solana RPC
+- **Website, Wallet & Sandbox:** https://audren.xyz
+- **Verified On-Chain Program:** `AUDDNwUhY7YPFQ7iwFev8mM1mByrTyW84oeNqeSxH3De` — reproducible Docker sBPFv3 build ([OtterSec Verified](https://verify.osec.io/status/AUDDNwUhY7YPFQ7iwFev8mM1mByrTyW84oeNqeSxH3De)) + on-chain Solana Program Metadata (`idl` & `security` on Mainnet & Devnet)
+- **Private Savings & Transfers:** Shared multi-asset shielded pool (Native SOL, Classic SPL, and compatible Token-2022) with hash-based spend proofs verified directly on Solana, zero trusted setup, and zero per-spend nullifier rent
+- **Everyday Spending Cards:** Load a separate pocket balance from your Vault and settle retail checkout in a single Solana transaction across SOL, SPL, and compatible Token-2022, with cold-seed reclaim
+- **Scoped Proof Permissions (`audren-permission/v2`):** Control who can verify your balance, for what purpose, how often, and for how long—zero Solana transactions, without sharing a permanent viewing key
+- **Direct RPC Recovery & Zero Lock-In:** Restore balances from a 32-byte seed over any Solana RPC with no indexer, and integrate via published Codama & Anchor IDLs directly or with our optional Apache-2.0 SDKs (`@audren-xyz/sdk@1.14.3`, Rust, Swift, Kotlin), `#![no_std]` `audren-cpi`, and independent Gateways
 
 ## Repositories
 
 | Repository | Description |
 |---|---|
-| [`audren-xyz/audren`](https://github.com/audren-xyz/audren) | Core Solana sBPFv3 program (`solana-verify` + OtterSec verified), `#![no_std]` `audren-cpi`, `SmallWood+GKR` native & WASM prover, IDLs, Rust/TypeScript/Swift/Kotlin SDKs, and Web App |
-| [`audren-xyz/gateway`](https://github.com/audren-xyz/gateway) | Standalone zero-lockup `audren-gateway/v1` (`@audren-xyz/gateway-core@1.6.2`, `@audren-xyz/gateway-conformance@1.3.0`) for Cloudflare Workers and Node 22+, supporting any SPL/Token-2022 asset and `SIMD-0742`/`SIMD-0759` readiness |
-| [`audren-xyz/examples`](https://github.com/audren-xyz/examples) | End-to-end runnable quickstarts and production patterns in Rust, TypeScript (`14` scripts), Swift, and Kotlin |
+| [`audren-xyz/audren`](https://github.com/audren-xyz/audren) | Core Solana sBPFv3 program (`solana-verify` + OtterSec verified), `#![no_std]` `audren-cpi`, native & WASM prover, IDLs, Rust/TypeScript/Swift/Kotlin SDKs, and Web App |
+| [`audren-xyz/gateway`](https://github.com/audren-xyz/gateway) | Optional zero-database `audren-gateway/v1` (`@audren-xyz/gateway-core@1.6.2`, `@audren-xyz/gateway-conformance@1.3.0`) for Cloudflare Workers and Node 22+ |
+| [`audren-xyz/examples`](https://github.com/audren-xyz/examples) | End-to-end runnable quickstarts and integration patterns in Rust, TypeScript (`14` scripts), Swift, and Kotlin |
 
 ## License & Security
 
