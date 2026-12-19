@@ -7,7 +7,7 @@
 - **Private Savings & Transfers:** Shared multi-asset shielded pool (Native SOL, Classic SPL, and compatible Token-2022) with zero-conjecture hash-based spend proofs verified directly on Solana, zero trusted setup, 3-tier split viewing keys (`audfvk1…` / `audivk1…`), and zero per-spend nullifier rent
 - **Everyday Spending Cards:** Load a separate pocket balance from your Vault and settle retail checkout in a single Solana transaction across SOL, SPL, and compatible Token-2022, with cold-seed reclaim
 - **Scoped Proof Permissions (`audren-permission/v2`):** Control who can verify your balance, for what purpose, how often, and for how long—zero Solana transactions, without sharing a permanent viewing key
-- **Direct RPC Recovery & Zero Lock-In:** Restore balances from a 32-byte seed (or watch-only `audfvk1…`) over any Solana RPC with no indexer, and integrate via published Codama & Anchor IDLs directly or with our optional Apache-2.0 SDKs (`@audren-xyz/sdk@1.15.0`, Rust, Swift, Kotlin), `#![no_std]` `audren-cpi`, and independent Gateways
+- **Direct RPC Recovery & Zero Lock-In:** Restore balances from a 32-byte seed (or watch-only `audfvk1…`) over any Solana RPC with no indexer, and integrate via published Codama & Anchor IDLs directly or with our optional Apache-2.0 SDKs (`@audren-xyz/sdk@1.15.1`, Rust, Swift, Kotlin), `#![no_std]` `audren-cpi`, and independent Gateways
 
 ## Repositories
 
