@@ -6,7 +6,7 @@ Audren (`v1.0.0`) uses pure hash-based post-quantum primitives across note owner
 
 ## Reporting a Vulnerability
 
-Please submit private vulnerability reports via GitHub Security Advisories:
+Please submit private vulnerability reports via GitHub Security Advisories or email `security@audren.xyz`:
 
 - Core protocol, program, WASM prover & SDKs: https://github.com/audren-xyz/audren/security/advisories/new
 - Standalone Gateway: https://github.com/audren-xyz/gateway/security/advisories/new
