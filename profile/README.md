@@ -14,7 +14,7 @@
 | Repository | Description |
 |---|---|
 | [`audren-xyz/audren`](https://github.com/audren-xyz/audren) | Core Solana sBPFv3 program (`solana-verify` + OtterSec verified), `#![no_std]` `audren-cpi`, native & WASM prover, IDLs, Rust/TypeScript/Swift/Kotlin SDKs, and Web App |
-| [`audren-xyz/gateway`](https://github.com/audren-xyz/gateway) | Optional `audren-gateway/v1` (`@audren-xyz/gateway-core@1.12.1`, `@audren-xyz/gateway-conformance@1.5.0`) for Cloudflare Workers and Node 22+ |
+| [`audren-xyz/gateway`](https://github.com/audren-xyz/gateway) | Optional `audren-gateway/v1` (`@audren-xyz/gateway-core@1.13.0`, `@audren-xyz/gateway-conformance@1.5.0`) for Cloudflare Workers and Node 22+ |
 | [`audren-xyz/examples`](https://github.com/audren-xyz/examples) | Offline 4-language runnable examples with reproducible assertions (Rust, TypeScript `16` scripts incl. zero-SDK raw Solana, one-call portfolio recovery, multi-aggregator swaps, & lending examples, Swift, and Kotlin); LiteSVM simulation & live cluster E2E harnesses live in `audren-xyz/audren` |
 
 ## License & Security
